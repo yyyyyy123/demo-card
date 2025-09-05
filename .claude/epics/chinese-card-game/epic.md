@@ -2,10 +2,10 @@
 name: chinese-card-game
 status: backlog
 created: 2025-09-05T17:02:36Z
-updated: 2025-09-05T17:41:07Z
+updated: 2025-09-05T18:17:19Z
 progress: 0%
 prd: .claude/prds/chinese-card-game.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com/yyyyyy123/demo-card/issues/1
 ---
 
 # Epic: 翻翻赏中文卡牌游戏
