@@ -1,0 +1,2 @@
+import{d as c,c as r,o as _,a as s}from"./index-CPDGu9Sy.js";const p={class:"home"},l=c({__name:"Home",setup(o){return(t,e)=>(_(),r("div",p,[...e[0]||(e[0]=[s("h1",null,"翻翻赏 - 中文卡牌游戏",-1),s("p",null,"Vue 3 + TypeScript + Pinia 项目已成功创建！",-1)])]))}}),d=(o,t)=>{const e=o.__vccOpts||o;for(const[n,a]of t)e[n]=a;return e},i=d(l,[["__scopeId","data-v-80dfec36"]]);export{i as default};
+//# sourceMappingURL=Home-xX8xawT2.js.map
